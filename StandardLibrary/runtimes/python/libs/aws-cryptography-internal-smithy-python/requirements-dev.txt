@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+black==24.3.0
+flake8<6.1
+mypy==1.0.0
+pytest<7.3
+pytest-asyncio<0.21.0
+pytest-cov<3.1

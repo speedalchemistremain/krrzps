@@ -1,0 +1,27 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+// Copyright Amazon.com Inc. or its affiliates. All Rights Reserved.
+// SPDX-License-Identifier: Apache-2.0
+// Do not modify this file. This file is machine generated, and any changes to it will be overwritten.
+using System;
+using AWS.Cryptography.MaterialProvidersTestVectorKeys;
+namespace AWS.Cryptography.MaterialProvidersTestVectorKeys
+{
+  public class KmsMrkAware
+  {
+    private string _keyId;
+    public string KeyId
+    {
+      get { return this._keyId; }
+      set { this._keyId = value; }
+    }
+    public bool IsSetKeyId()
+    {
+      return this._keyId != null;
+    }
+    public void Validate()
+    {
+      if (!IsSetKeyId()) throw new System.ArgumentException("Missing value for required property 'KeyId'");
+
+    }
+  }
+}

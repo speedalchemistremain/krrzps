@@ -1,0 +1,11 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+TestResults
+ImplementationFromDafny.cs
+TestsFromDafny.cs
+ImplementationFromDafny-cs.dtr
+TestsFromDafny-cs.dtr
+
+**/bin
+**/obj
+
+runtimes/net/Folder.DotSettings.user

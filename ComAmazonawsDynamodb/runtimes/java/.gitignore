@@ -1,0 +1,23 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# JetBrains
+.idea/*
+*.iml
+
+# Dafny Compile Temp
+temp
+temp-tests
+
+# Maven
+target
+
+# Mac OS X
+.DS_Store
+
+# Gradle
+/.gradle/
+/build/
+/target/
+
+# Dafny Generated Java
+src/main/dafny-generated/
+src/test/dafny-generated/

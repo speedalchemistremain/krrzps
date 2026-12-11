@@ -1,0 +1,54 @@
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      all:
+        patterns: ["*"]
+
+  - package-ecosystem: "gradle"
+    directories:
+      - "*/runtimes/java"
+    schedule:
+      interval: "weekly"
+    groups:
+      all:
+        patterns: ["*"]
+
+  - package-ecosystem: "nuget"
+    directories:
+      - "*/runtimes/net"
+    schedule:
+      interval: "weekly"
+    groups:
+      all:
+        patterns: ["*"]
+
+  - package-ecosystem: "gomod"
+    directories:
+      - "*/runtimes/go/*"
+    schedule:
+      interval: "weekly"
+    groups:
+      all:
+        patterns: ["*"]
+
+  - package-ecosystem: "pip"
+    directories:
+      - "*/runtimes/python"
+    schedule:
+      interval: "weekly"
+    groups:
+      all:
+        patterns: ["*"]
+
+  - package-ecosystem: "cargo"
+    directories:
+      - "*/runtimes/rust"
+    schedule:
+      interval: "weekly"
+    groups:
+      all:
+        patterns: ["*"]
